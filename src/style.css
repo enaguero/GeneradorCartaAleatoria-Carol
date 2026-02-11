@@ -1,5 +1,56 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
-
-body{
+body {
+    text-align: center;
+    font-family: Arial;
+    padding: 50px;
+    background:linear-gradient(135deg, #023706d4 0%, #17e02bdb 100% );
+}
+#card {
+    width: 300px;
+    height: 450px;
+    margin: 20px auto;
+    border: 4px solid #333;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
     background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    font-size: 90px;
+    font-weight: bold;
+}
+.top-suit {
+    align-self: flex-start;
+    position: relative;
+    font-size: 80px;
+    margin: 10px;
+}
+.bottom-suit{
+    font-size: 80px;
+    align-self: flex-end;
+    transform: rotate(180deg);
+    margin: 10px;
+}
+.black {
+    color: black;
+}
+.red {
+    color: red;
+}
+input {
+    width: 70px;
+    padding: 8px;
+    margin: 5px;
+}
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    background: #0cbe50;
+    color: rgb(12, 12, 12);
+    border: none;
+    border-circle: 20px;
+    cursor: pointer;
+}
+button:hover {
+    background: #68c855;
 }
